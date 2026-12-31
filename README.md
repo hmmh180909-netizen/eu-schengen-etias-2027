@@ -205,6 +205,6 @@ Suggested attribution for data use:
 
 - EuroCalc Lab: https://eurocalc-lab.pages.dev/
 - Schengen 90/180 day calculator: https://eurocalc-lab.pages.dev/
-- EU261 & UK261 calculator: https://eurocalc-lab.pages.dev/
+- EU261 & UK261 calculator: https://eurocalc-lab.pages.dev/eu261/
 - ETIAS & city tourist tax calculator: https://eurocalc-lab.pages.dev/etias-cost/
 - Repository: https://github.com/hmmh180909-netizen/eu-schengen-etias-2027
