@@ -1,0 +1,30 @@
+country_code,country,eu_member,joined_schengen_year,full_membership_from,note,sources
+AT,Austria,true,1997,,,schengen_area_ec;schengen_history_ec
+BE,Belgium,true,1995,,,schengen_area_ec;schengen_history_ec
+BG,Bulgaria,true,2025,2025-01-01,Air and sea border controls lifted 31 March 2024; land border controls lifted 1 January 2025 (full membership).,schengen_area_ec;schengen_history_ec;bgro_join_2025
+HR,Croatia,true,2023,2023-01-01,Land border controls lifted 1 January 2023; air border controls 26 March 2023.,schengen_area_ec;schengen_history_ec;bgro_join_2025
+CZ,Czechia,true,2007,,,schengen_area_ec;schengen_history_ec
+DK,Denmark,true,2001,,Applies the Schengen acquis under an interinstitutional agreement (it holds an opt-out from EU justice and home affairs measures); listed among the 29 Schengen countries by the European Commission.,schengen_area_ec;schengen_history_ec
+EE,Estonia,true,2007,,,schengen_area_ec;schengen_history_ec
+FI,Finland,true,2001,,,schengen_area_ec;schengen_history_ec
+FR,France,true,1995,,,schengen_area_ec;schengen_history_ec
+DE,Germany,true,1995,,,schengen_area_ec;schengen_history_ec
+GR,Greece,true,2000,,,schengen_area_ec;schengen_history_ec
+HU,Hungary,true,2007,,,schengen_area_ec;schengen_history_ec
+IS,Iceland,false,2001,,EFTA state associated with the Schengen acquis.,schengen_area_ec;schengen_history_ec
+IT,Italy,true,1997,,,schengen_area_ec;schengen_history_ec
+LV,Latvia,true,2007,,,schengen_area_ec;schengen_history_ec
+LI,Liechtenstein,false,2011,,EFTA state associated with the Schengen acquis.,schengen_area_ec;schengen_history_ec
+LT,Lithuania,true,2007,,,schengen_area_ec;schengen_history_ec
+LU,Luxembourg,true,1995,,,schengen_area_ec;schengen_history_ec
+MT,Malta,true,2007,,,schengen_area_ec;schengen_history_ec
+NL,Netherlands,true,1995,,,schengen_area_ec;schengen_history_ec
+NO,Norway,false,2001,,EFTA state associated with the Schengen acquis.,schengen_area_ec;schengen_history_ec
+PL,Poland,true,2007,,,schengen_area_ec;schengen_history_ec
+PT,Portugal,true,1995,,,schengen_area_ec;schengen_history_ec
+RO,Romania,true,2025,2025-01-01,Air and sea border controls lifted 31 March 2024; land border controls lifted 1 January 2025 (full membership).,schengen_area_ec;schengen_history_ec;bgro_join_2025
+SK,Slovakia,true,2007,,,schengen_area_ec;schengen_history_ec
+SI,Slovenia,true,2007,,,schengen_area_ec;schengen_history_ec
+ES,Spain,true,1995,,,schengen_area_ec;schengen_history_ec
+SE,Sweden,true,2001,,,schengen_area_ec;schengen_history_ec
+CH,Switzerland,false,2008,,EFTA state associated with the Schengen acquis (land borders December 2008; air borders 29 March 2009).,schengen_area_ec;schengen_history_ec

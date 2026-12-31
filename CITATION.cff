@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "EU Schengen · ETIAS · EES · EU261 Open Data (2026–2027 rule set)"
+abstract: "Structured data for the EU ETIAS fee and planned 2027 start, the Entry/Exit System timeline, the Schengen 90/180 short-stay rule and its 29 member countries, and the EU261 / UK261 flight compensation tiers including Regulation (EU) 2026/2202."
+type: dataset
+version: 1.0.0
+date-released: 2026-12-31
+license: CC-BY-4.0
+url: "https://github.com/hmmh180909-netizen/eu-schengen-etias-2027"
+repository-code: "https://github.com/hmmh180909-netizen/eu-schengen-etias-2027"
+keywords:
+  - europa
+  - etias
+  - ees
+  - schengen
+  - eu261
+  - uk261
+  - open-data
+  - json-dataset
+authors:
+  - name: "WiseLab (EuroCalc Lab)"
+    website: "https://eurocalc-lab.pages.dev/"

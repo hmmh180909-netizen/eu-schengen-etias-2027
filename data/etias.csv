@@ -1,0 +1,17 @@
+section,field,value,unit,note,sources
+status,status,planned,,ETIAS is not in operation and no applications for travel authorisations are collected as of 2026-12-31. The European Union will announce the specific date for the start of ETIAS several months before launch.,com_2026_682;etias_official_what
+planned_start,quarter,2027-Q2,,Entry into operations for ETIAS is currently planned for the second quarter of 2027.,com_2026_682
+planned_start,exact_date,,,not announced,com_2026_682;etias_official_faq
+fee,amount,20,EUR,per application; previously EUR 7,etias_fee_2025_1411;etias_ec_news_2025;etias_official_need
+fee,previous_amount,7,EUR,,etias_fee_2025_1411;etias_ec_news_2025;etias_official_need
+fee,legal_basis,"Regulation (EU) 2018/1240, Article 18(1) as replaced by Delegated Regulation (EU) 2025/1411, Article 1",,,etias_fee_2025_1411;etias_ec_news_2025;etias_official_need
+fee_exemption,age_under_18,0,EUR,Applicants under 18 years of age are exempt from the payment of the fee (an authorisation is still required).,etias_official_need;etias_ec_news_2025
+fee_exemption,age_above_70,0,EUR,Applicants above 70 years of age are exempt from the payment of the fee (an authorisation is still required).,etias_official_need;etias_ec_news_2025
+fee_exemption,family_member_of_eu_national,0,EUR,Family members of an EU national who fulfil the conditions to qualify for family member status are exempt from payment.,etias_official_need;etias_official_what
+authorisation,validity_years,3,years,"Valid for three years or until the travel document expires, whichever comes first. A new passport requires a new ETIAS travel authorisation.",etias_official_what;etias_official_faq
+authorisation,stay_limit_days,90,days,Short-term stays of normally up to 90 days in any 180-day period across the ETIAS countries.,etias_official_what;etias_official_faq
+processing,decision_within_days,4,days,Most applications are processed within minutes.,etias_official_what
+processing,extended_for_additional_info_days,14,days,,etias_official_what
+processing,extended_for_interview_days,30,days,,etias_official_what
+coverage,countries_requiring_etias_count,30,countries,29 Schengen countries plus Cyprus,etias_official_who
+coverage,visa_exempt_nationalities_count,59,countries/territories,nationals listed on the official ETIAS website,etias_official_who

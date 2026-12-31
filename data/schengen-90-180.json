@@ -1,0 +1,433 @@
+{
+  "schema_version": "1.0.0",
+  "dataset": "schengen-90-180",
+  "title": "Schengen 90/180-day short-stay rule",
+  "description": "The Schengen short-stay rule (maximum 90 days in any 180-day period), how the rolling window is counted, the 29 Schengen countries with the year internal border controls were abolished, and the main exceptions.",
+  "checked": "2026-12-31",
+  "license": "CC-BY-4.0",
+  "homepage": "https://eurocalc-lab.pages.dev/",
+  "repository": "https://github.com/hmmh180909-netizen/eu-schengen-etias-2027",
+  "rule": {
+    "id": "schengen-90-180",
+    "max_days": 90,
+    "window_days": 180,
+    "area": "Schengen area (29 countries)",
+    "statement": "A short-stay visitor may be present in the Schengen area for at most 90 days in any period of 180 days.",
+    "calculation_method": "For each day of stay, look back over the 180 days preceding that day, count the days of presence in the Schengen area and check that the total does not exceed 90 days. The date of entry is the first day of stay and the date of exit is the last day of stay.",
+    "entry_and_exit_days_count": true,
+    "resets_on_1_january": false,
+    "rolling_window": true,
+    "applies_in": "The 29 Schengen countries, counted as one area for short stays",
+    "legal_basis": "Regulation (EU) 2016/399 (Schengen Borders Code), Article 6(1)–(2)",
+    "sources": [
+      "sbc_2016_399",
+      "ec_short_stay_calculator",
+      "schengen_area_ec"
+    ]
+  },
+  "member_count": 29,
+  "members": [
+    {
+      "code": "AT",
+      "name": "Austria",
+      "eu_member": true,
+      "joined_schengen_year": 1997,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "eu_member": true,
+      "joined_schengen_year": 1995,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "eu_member": true,
+      "joined_schengen_year": 2025,
+      "full_membership_from": "2025-01-01",
+      "note": "Air and sea border controls lifted 31 March 2024; land border controls lifted 1 January 2025 (full membership).",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec",
+        "bgro_join_2025"
+      ]
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "eu_member": true,
+      "joined_schengen_year": 2023,
+      "full_membership_from": "2023-01-01",
+      "note": "Land border controls lifted 1 January 2023; air border controls 26 March 2023.",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec",
+        "bgro_join_2025"
+      ]
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "eu_member": true,
+      "joined_schengen_year": 2007,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "eu_member": true,
+      "joined_schengen_year": 2001,
+      "full_membership_from": null,
+      "note": "Applies the Schengen acquis under an interinstitutional agreement (it holds an opt-out from EU justice and home affairs measures); listed among the 29 Schengen countries by the European Commission.",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "eu_member": true,
+      "joined_schengen_year": 2007,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "eu_member": true,
+      "joined_schengen_year": 2001,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "eu_member": true,
+      "joined_schengen_year": 1995,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "eu_member": true,
+      "joined_schengen_year": 1995,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "eu_member": true,
+      "joined_schengen_year": 2000,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "eu_member": true,
+      "joined_schengen_year": 2007,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "eu_member": false,
+      "joined_schengen_year": 2001,
+      "full_membership_from": null,
+      "note": "EFTA state associated with the Schengen acquis.",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "eu_member": true,
+      "joined_schengen_year": 1997,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "eu_member": true,
+      "joined_schengen_year": 2007,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "eu_member": false,
+      "joined_schengen_year": 2011,
+      "full_membership_from": null,
+      "note": "EFTA state associated with the Schengen acquis.",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "eu_member": true,
+      "joined_schengen_year": 2007,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "eu_member": true,
+      "joined_schengen_year": 1995,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "eu_member": true,
+      "joined_schengen_year": 2007,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "eu_member": true,
+      "joined_schengen_year": 1995,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "eu_member": false,
+      "joined_schengen_year": 2001,
+      "full_membership_from": null,
+      "note": "EFTA state associated with the Schengen acquis.",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "eu_member": true,
+      "joined_schengen_year": 2007,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "eu_member": true,
+      "joined_schengen_year": 1995,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "eu_member": true,
+      "joined_schengen_year": 2025,
+      "full_membership_from": "2025-01-01",
+      "note": "Air and sea border controls lifted 31 March 2024; land border controls lifted 1 January 2025 (full membership).",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec",
+        "bgro_join_2025"
+      ]
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "eu_member": true,
+      "joined_schengen_year": 2007,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "eu_member": true,
+      "joined_schengen_year": 2007,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "eu_member": true,
+      "joined_schengen_year": 1995,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "eu_member": true,
+      "joined_schengen_year": 2001,
+      "full_membership_from": null,
+      "note": "",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "eu_member": false,
+      "joined_schengen_year": 2008,
+      "full_membership_from": null,
+      "note": "EFTA state associated with the Schengen acquis (land borders December 2008; air borders 29 March 2009).",
+      "sources": [
+        "schengen_area_ec",
+        "schengen_history_ec"
+      ]
+    }
+  ],
+  "not_in_schengen": [
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "note": "Opt-out under the Schengen Protocol; continues to apply its own visa and border policies (participates in some Schengen areas such as SIS).",
+      "sources": [
+        "schengen_area_ec"
+      ]
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "note": "Participates in Schengen cooperation, but internal border controls have not yet been lifted; integration is under way. Cyprus is one of the 30 ETIAS countries; its stays are counted separately for ETIAS.",
+      "sources": [
+        "schengen_area_ec",
+        "com_2026_682",
+        "etias_official_what"
+      ]
+    }
+  ],
+  "exceptions": [
+    {
+      "id": "residence_permits",
+      "rule": "Holders of a residence permit or long-stay visa (D visa) are outside the short-stay rule while the permit or visa is valid; days spent under them do not count toward the 90/180 limit."
+    },
+    {
+      "id": "eu_citizens_and_family",
+      "rule": "EU/EEA/Swiss citizens and their family members holding a residence card under Directive 2004/38/EC do not count their stay against the 90/180 limit."
+    },
+    {
+      "id": "cyprus_etias",
+      "rule": "For ETIAS, stays in Cyprus are calculated separately and do not count towards the 90 days allowed in the other ETIAS countries."
+    }
+  ],
+  "exceptions_sources": [
+    "sbc_2016_399",
+    "etias_official_what"
+  ],
+  "etias_country_count": 30,
+  "etias_country_note": "ETIAS covers the 29 Schengen countries plus Cyprus. ETIAS does not change the 90/180 rule.",
+  "calculator_url": "https://eurocalc-lab.pages.dev/",
+  "sources": [
+    "sbc_2016_399",
+    "ec_short_stay_calculator",
+    "schengen_area_ec",
+    "schengen_history_ec",
+    "bgro_join_2025",
+    "consilium_schengen",
+    "com_2026_682",
+    "eurocalc_home"
+  ]
+}

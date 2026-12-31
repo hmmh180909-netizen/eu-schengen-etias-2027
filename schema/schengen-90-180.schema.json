@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hmmh180909-netizen/eu-schengen-etias-2027/schema/schengen-90-180.schema.json",
+  "title": "Schengen 90/180 dataset schema (v1.0.0)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dataset",
+    "title",
+    "checked",
+    "license",
+    "rule",
+    "member_count",
+    "members",
+    "not_in_schengen",
+    "exceptions",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "dataset": {
+      "type": "string",
+      "const": "schengen-90-180"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "checked": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "license": {
+      "type": "string",
+      "const": "CC-BY-4.0"
+    },
+    "homepage": {
+      "type": "string"
+    },
+    "repository": {
+      "type": "string"
+    },
+    "rule": {
+      "type": "object",
+      "required": [
+        "max_days",
+        "window_days",
+        "statement",
+        "calculation_method",
+        "entry_and_exit_days_count",
+        "resets_on_1_january",
+        "legal_basis",
+        "sources"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "max_days": {
+          "type": "integer",
+          "const": 90
+        },
+        "window_days": {
+          "type": "integer",
+          "const": 180
+        },
+        "area": {
+          "type": "string"
+        },
+        "statement": {
+          "type": "string"
+        },
+        "calculation_method": {
+          "type": "string"
+        },
+        "entry_and_exit_days_count": {
+          "type": "boolean",
+          "const": true
+        },
+        "resets_on_1_january": {
+          "type": "boolean",
+          "const": false
+        },
+        "rolling_window": {
+          "type": "boolean"
+        },
+        "applies_in": {
+          "type": "string"
+        },
+        "legal_basis": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "member_count": {
+      "type": "integer",
+      "minimum": 1,
+      "const": 29
+    },
+    "members": {
+      "type": "array",
+      "minItems": 29,
+      "maxItems": 29,
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "eu_member",
+          "joined_schengen_year",
+          "sources"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "eu_member": {
+            "type": "boolean"
+          },
+          "joined_schengen_year": {
+            "type": "integer",
+            "minimum": 1985,
+            "maximum": 2030
+          },
+          "full_membership_from": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "note": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "not_in_schengen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "note",
+          "sources"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "rule"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "rule": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "exceptions_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "etias_country_count": {
+      "type": "integer"
+    },
+    "etias_country_note": {
+      "type": "string"
+    },
+    "calculator_url": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  }
+}

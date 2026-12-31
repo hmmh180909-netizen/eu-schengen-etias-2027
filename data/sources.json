@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Sources — EU Schengen · ETIAS · EES · EU261 open data",
+  "checked": "2026-12-31",
+  "note": "Every fact in data/*.json carries one or more source ids that resolve to an entry in this file. Official sources are cited by the EU/UK institution that publishes them; companion entries point to the EuroCalc Lab calculators that use the data.",
+  "sources": [
+    {
+      "id": "sbc_2016_399",
+      "title": "Schengen Borders Code — Regulation (EU) 2016/399, Article 6",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/399/oj",
+      "published": "2016-03-23",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Article 6(1)–(2): third-country nationals may stay no more than 90 days in any 180-day period, counting the 180 days preceding each day of stay; the date of entry is the first day of stay and the date of exit the last day."
+    },
+    {
+      "id": "schengen_area_ec",
+      "title": "The Schengen area",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+      "published": "2025-05-27",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "29 countries: 25 EU Member States plus Iceland, Norway, Switzerland and Liechtenstein. Cyprus participates but internal border controls have not yet been lifted; Ireland operates an opt-out."
+    },
+    {
+      "id": "schengen_history_ec",
+      "title": "History of Schengen",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/history-schengen_en",
+      "published": "2025-03-24",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Timeline of the abolition of internal border controls: 1995, 1997 (Italy, Austria), 2000 (Greece), 2001 (Denmark, Finland, Sweden, Norway, Iceland), 2007 (Czechia, Estonia, Hungary, Latvia, Lithuania, Malta, Poland, Slovenia, Slovakia), 2008 (Switzerland), 2011 (Liechtenstein), 2023 (Croatia), 2024 (Bulgaria, Romania), 2025 (land borders Bulgaria, Romania)."
+    },
+    {
+      "id": "bgro_join_2025",
+      "title": "Bulgaria and Romania join the Schengen Area",
+      "publisher": "European Commission",
+      "url": "https://home-affairs.ec.europa.eu/news/bulgaria-and-romania-join-schengen-area-2025-01-03_en",
+      "published": "2025-01-03",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Internal air and sea border controls were lifted on 31 March 2024; checks on persons at internal land borders were lifted on 1 January 2025, making Bulgaria and Romania full members."
+    },
+    {
+      "id": "consilium_schengen",
+      "title": "The Schengen area explained",
+      "publisher": "Council of the European Union",
+      "url": "https://www.consilium.europa.eu/en/policies/schengen-area/",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "29 countries: 25 of the 27 EU member states plus Iceland, Liechtenstein, Norway and Switzerland. Controls at the internal borders with Cyprus have not yet been lifted; Ireland is not part of the Schengen area."
+    },
+    {
+      "id": "ec_short_stay_calculator",
+      "title": "Schengen short-stay calculator (short-stay visa page)",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/short-stay-visa_en",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "The Commission's own short-stay calculator; the day of entry and the day of exit both count as days of stay."
+    },
+    {
+      "id": "etias_regulation_2018_1240",
+      "title": "Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS)",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2018/1240/oj",
+      "published": "2018-09-19",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "The ETIAS Regulation (OJ L 236, 19.9.2018). Article 18 sets the travel authorisation fee, amended by Delegated Regulation (EU) 2025/1411."
+    },
+    {
+      "id": "etias_fee_2025_1411",
+      "title": "Commission Delegated Regulation (EU) 2025/1411 amending Regulation (EU) 2018/1240 as regards the ETIAS travel authorisation fee",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1411",
+      "published": "2025-10-29",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Adopted 16 July 2025, OJ L 2025/1411 of 29.10.2025, in force 20 days after publication (18 November 2025). Article 1 replaces Article 18(1): 'A travel authorisation fee of EUR 20 shall be paid by the applicant for each application.'"
+    },
+    {
+      "id": "etias_ec_news_2025",
+      "title": "The European travel authorisation ETIAS will cost EUR 20",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en",
+      "published": "2025-07-17",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Fee raised from EUR 7 to EUR 20; individuals under 18 or over 70 are exempt from paying the fee."
+    },
+    {
+      "id": "com_2026_682",
+      "title": "COM(2026) 682 final — Communication on the verification of the full application of the Schengen acquis by Cyprus",
+      "publisher": "European Commission",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=COM%3A2026%3A682%3AFIN",
+      "published": "2026-12-01",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Brussels, 1.12.2026. Footnote 25: 'Entry into operations for ETIAS is currently planned for the second quarter of 2027.' The Communication also confirms the Schengen area encompasses 29 countries."
+    },
+    {
+      "id": "etias_official_what",
+      "title": "What is ETIAS",
+      "publisher": "European Union — official ETIAS website (travel-europe.europa.eu)",
+      "url": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "ETIAS is currently not in operation and no applications are collected. Valid up to three years or until the passport expires; 30 European countries; EUR 20; stay up to 90 days in any 180-day period; processing times; Cyprus stay counted separately."
+    },
+    {
+      "id": "etias_official_who",
+      "title": "Who should apply",
+      "publisher": "European Union — official ETIAS website",
+      "url": "https://travel-europe.europa.eu/etias/about-etias/who-should-apply",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "The 30 European countries requiring ETIAS (the 29 Schengen countries plus Cyprus) and the list of visa-exempt nationalities that need an ETIAS travel authorisation."
+    },
+    {
+      "id": "etias_official_need",
+      "title": "What you need to apply",
+      "publisher": "European Union — official ETIAS website",
+      "url": "https://travel-europe.europa.eu/etias/how-to-apply/what-you-need-to-apply",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "EUR 20 application fee; applicants under 18 or above 70 years of age are exempt from payment; family members of an EU national who qualify for family member status are also exempt. Travel document must not expire in less than three months and must not be older than 10 years."
+    },
+    {
+      "id": "etias_official_faq",
+      "title": "Frequently asked questions — ETIAS",
+      "publisher": "European Union — official ETIAS website",
+      "url": "https://travel-europe.europa.eu/etias/faq",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Seeks confirmation that no applications are collected while ETIAS is not in operation; the EU will announce the specific start date several months before launch."
+    },
+    {
+      "id": "ees_regulation_2017_2226",
+      "title": "Regulation (EU) 2017/2226 establishing the Entry/Exit System (EES)",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2017/2226/oj",
+      "published": "2017-12-09",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "The EES Regulation (OJ L 327, 9.12.2017)."
+    },
+    {
+      "id": "ees_progressive_2025_1534",
+      "title": "Regulation (EU) 2025/1534 on temporary derogations as regards the progressive start of operations of the Entry/Exit System",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1534",
+      "published": "2025-07-23",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Adopted 18 July 2025, entered into force 26 July 2025. Provides for a progressive start of operations of the EES of 180 days, with minimum shares of border crossings registered by days 30, 90, 150 and 170."
+    },
+    {
+      "id": "ees_start_decision_2025_1544",
+      "title": "Commission Implementing Decision (EU) 2025/1544 determining the date from which the Entry/Exit System is to start operations",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025D1544",
+      "published": "2025-07-30",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Article 1: the EES shall start operations on 12 October 2025."
+    },
+    {
+      "id": "ees_ec_smart_borders",
+      "title": "Smart Borders",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en",
+      "published": "2026-04-10",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "EES became fully operational on 10 April 2026. ETIAS is currently not in operation."
+    },
+    {
+      "id": "ees_ec_entry_exit",
+      "title": "Entry-Exit System (EES)",
+      "publisher": "European Commission, DG Migration and Home Affairs",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en",
+      "published": "2026-04-10",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "As of 10 April 2026 the EES replaces the stamping of passports, allowing automatic detection of overstayers. Commission set 12 October 2025 as the launch date for the progressive start; fully operational 10 April 2026."
+    },
+    {
+      "id": "ees_official_what",
+      "title": "What is the EES?",
+      "publisher": "European Union — official EES website (travel-europe.europa.eu)",
+      "url": "https://travel-europe.europa.eu/ees/what-is-the-ees",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Lists the European countries using the EES, who must be registered (visa-required and visa-exempt non-EU nationals travelling for a short stay) and notes that passports are still stamped manually in Cyprus and Ireland."
+    },
+    {
+      "id": "ees_official_exempt",
+      "title": "To whom does the EES not apply?",
+      "publisher": "European Union — official EES website",
+      "url": "https://travel-europe.europa.eu/ees/to-whom-does-ees-not-apply",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Exemptions from EES registration, legal base Article 2(3) of Regulation (EU) 2017/2226."
+    },
+    {
+      "id": "ees_official_faq",
+      "title": "FAQs about EES",
+      "publisher": "European Union — official EES website",
+      "url": "https://travel-europe.europa.eu/ees/faq",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "The progressive implementation lasted until 9 April 2026; from 10 April 2026 the EES is fully operational at all external border crossing points of the European countries using the system."
+    },
+    {
+      "id": "eu261_2004",
+      "title": "Regulation (EC) No 261/2004 (Article 6 delay, Article 7 compensation)",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+      "published": "2004-02-17",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "OJ L 46, 17.2.2004. Article 7(1): EUR 250 (≤1 500 km) / EUR 400 (intra-Community >1 500 km and other flights 1 500–3 500 km) / EUR 600 (all other flights); Article 7(2): 50 % reduction if rerouted arrival is within 2/3/4 hours; Article 6: assistance at 2/3/4 hours."
+    },
+    {
+      "id": "eu261_2026_2202",
+      "title": "Regulation (EU) 2026/2202 amending Regulation (EC) No 261/2004 and Council Regulation (EC) No 2027/97",
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2202",
+      "published": "2026-10-02",
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "Adopted 16 September 2026, OJ L 2026/2202 of 2.10.2026. Article 3: enters into force on the 20th day after publication (22 October 2026) and applies from 23 October 2027. Keeps EUR 250/400/600; adds Article 6a (tarmac delay), 6b (missed connecting flight), 6c and Annex (extraordinary circumstances), 7(9) (9-month claim, 30-day answer), 8a (vouchers), 15a (complaints); new Article 5(5) cancellation notice threshold of 14 calendar days; Article 7(2) 50 % reduction for the EUR 600 band when arrival delay is ≤ 4 hours."
+    },
+    {
+      "id": "caa_delays",
+      "title": "Delays — your rights when a flight is delayed or diverted (UK261)",
+      "publisher": "UK Civil Aviation Authority",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "UK261 compensation: £220 (under 1 500 km), £350 (1 500–3 500 km), £520 (over 3 500 km; £260 if arrival is 3–4 hours late). Care at 2/3/4 hours; refund if delayed at least 5 hours; compensation if arrival is more than three hours late."
+    },
+    {
+      "id": "uk261_legislation",
+      "title": "Regulation (EC) No 261/2004 as retained in UK law (UK261)",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/eur/2004/261/body",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "official",
+      "note": "The retained EU Regulation that UK261 applies; amounts converted to pounds sterling (£220 / £350 / £520) by the Air Passenger Rights and Air Travel Organisers' Licensing (Amendment) (EU Exit) Regulations 2019."
+    },
+    {
+      "id": "eurocalc_home",
+      "title": "EuroCalc Lab — Schengen 90/180 day calculator",
+      "publisher": "WiseLab (EuroCalc Lab)",
+      "url": "https://eurocalc-lab.pages.dev/",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "companion",
+      "note": "Companion calculator that uses the Schengen 90/180 figures in this repository."
+    },
+    {
+      "id": "eurocalc_etias",
+      "title": "EuroCalc Lab — ETIAS & city tourist tax calculator",
+      "publisher": "WiseLab (EuroCalc Lab)",
+      "url": "https://eurocalc-lab.pages.dev/etias-cost/",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "companion",
+      "note": "Companion calculator that uses the ETIAS and city-tax figures in this repository."
+    },
+    {
+      "id": "eurocalc_eu261",
+      "title": "EuroCalc Lab — EU261 & UK261 flight compensation calculator",
+      "publisher": "WiseLab (EuroCalc Lab)",
+      "url": "https://eurocalc-lab.pages.dev/eu261/",
+      "published": null,
+      "checked": "2026-12-31",
+      "type": "companion",
+      "note": "Companion calculator that uses the EU261 / UK261 tiers in this repository."
+    }
+  ]
+}

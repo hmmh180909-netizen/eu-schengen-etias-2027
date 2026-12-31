@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0.0",
+  "dataset": "etias",
+  "title": "ETIAS — European Travel Information and Authorisation System (2027 rule set)",
+  "description": "ETIAS fee (EUR 20), fee exemptions, validity, the 30 countries requiring ETIAS, the planned start of operations (second quarter of 2027) and the visa-exempt nationalities that will need an authorisation.",
+  "checked": "2026-12-31",
+  "license": "CC-BY-4.0",
+  "homepage": "https://eurocalc-lab.pages.dev/etias-cost/",
+  "repository": "https://github.com/hmmh180909-netizen/eu-schengen-etias-2027",
+  "status": "planned",
+  "status_note": "ETIAS is not in operation and no applications for travel authorisations are collected as of 2026-12-31. The European Union will announce the specific date for the start of ETIAS several months before launch.",
+  "planned_start": {
+    "quarter": "2027-Q2",
+    "exact_date": null,
+    "date_status": "planned_not_announced",
+    "statement": "Entry into operations for ETIAS is currently planned for the second quarter of 2027.",
+    "basis": "COM(2026) 682 final (1 December 2026), footnote 25",
+    "sources": [
+      "com_2026_682",
+      "etias_official_what",
+      "etias_official_faq"
+    ]
+  },
+  "legal_framework": {
+    "regulation": "Regulation (EU) 2018/1240 of 12 September 2018 establishing a European Travel Information and Authorisation System (ETIAS)",
+    "fee_amendment": "Commission Delegated Regulation (EU) 2025/1411 of 16 July 2025 (OJ L 2025/1411, 29.10.2025)",
+    "sources": [
+      "etias_regulation_2018_1240",
+      "etias_fee_2025_1411"
+    ]
+  },
+  "fee": {
+    "amount": 20,
+    "currency": "EUR",
+    "per": "application",
+    "previous_amount": 7,
+    "previous_amount_currency": "EUR",
+    "legal_basis": "Regulation (EU) 2018/1240, Article 18(1) as replaced by Delegated Regulation (EU) 2025/1411, Article 1",
+    "sources": [
+      "etias_fee_2025_1411",
+      "etias_ec_news_2025",
+      "etias_official_need"
+    ]
+  },
+  "fee_exemptions": [
+    {
+      "id": "age_under_18",
+      "rule": "Applicants under 18 years of age are exempt from the payment of the fee (an authorisation is still required).",
+      "sources": [
+        "etias_official_need",
+        "etias_ec_news_2025"
+      ]
+    },
+    {
+      "id": "age_above_70",
+      "rule": "Applicants above 70 years of age are exempt from the payment of the fee (an authorisation is still required).",
+      "sources": [
+        "etias_official_need",
+        "etias_ec_news_2025"
+      ]
+    },
+    {
+      "id": "family_member_of_eu_national",
+      "rule": "Family members of an EU national who fulfil the conditions to qualify for family member status are exempt from payment.",
+      "sources": [
+        "etias_official_need",
+        "etias_official_what"
+      ]
+    }
+  ],
+  "authorisation": {
+    "validity_years": 3,
+    "validity_rule": "Valid for three years or until the travel document expires, whichever comes first. A new passport requires a new ETIAS travel authorisation.",
+    "linked_to": "the traveller's passport / travel document",
+    "stay_limit": "Short-term stays of normally up to 90 days in any 180-day period across the ETIAS countries.",
+    "cyprus_rule": "Travelling to or from Cyprus: the duration of stay there is calculated separately and does not count towards the 90 days allowed in the other European countries requiring ETIAS.",
+    "not_a_visa": "An ETIAS travel authorisation is not a visa or a residence permit and does not guarantee entry; border guards verify the entry conditions on arrival.",
+    "sources": [
+      "etias_official_what",
+      "etias_official_faq"
+    ]
+  },
+  "processing": {
+    "typical": "Most applications are processed within minutes.",
+    "decision_within_days": 4,
+    "extended_for_additional_info_days": 14,
+    "extended_for_interview_days": 30,
+    "sources": [
+      "etias_official_what"
+    ]
+  },
+  "application_channels": [
+    {
+      "name": "Official ETIAS website",
+      "url": "https://travel-europe.europa.eu/etias_en",
+      "official": true
+    },
+    {
+      "name": "Official ETIAS mobile application",
+      "url": "https://travel-europe.europa.eu/etias_en",
+      "official": true
+    }
+  ],
+  "travel_document_rules": [
+    {
+      "rule": "A valid travel document to which a visa may be affixed is required to apply.",
+      "sources": [
+        "etias_official_need"
+      ]
+    },
+    {
+      "rule": "The travel document should not expire in less than three months and should not be older than 10 years.",
+      "sources": [
+        "etias_official_need"
+      ]
+    },
+    {
+      "rule": "Applications for minors (under 18) must be submitted by a person exercising parental authority or legal guardianship.",
+      "sources": [
+        "etias_official_need"
+      ]
+    }
+  ],
+  "countries_requiring_etias_count": 30,
+  "countries_requiring_etias": [
+    {
+      "code": "AT",
+      "name": "Austria",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "schengen_member": false,
+      "note": "Participates in the Schengen cooperation; internal border controls not yet lifted (ETIAS covers 30 countries: the 29 Schengen countries plus Cyprus)."
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "schengen_member": true,
+      "note": ""
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "schengen_member": true,
+      "note": ""
+    }
+  ],
+  "visa_exempt_nationalities_count": 59,
+  "visa_exempt_nationalities": [
+    "Albania",
+    "Antigua and Barbuda",
+    "Argentina",
+    "Australia",
+    "Barbados",
+    "Bosnia and Herzegovina",
+    "Brazil",
+    "Brunei",
+    "Canada",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Dominica",
+    "El Salvador",
+    "Georgia",
+    "Grenada",
+    "Guatemala",
+    "Honduras",
+    "Hong Kong",
+    "Israel",
+    "Japan",
+    "Kiribati",
+    "Kosovo",
+    "Macao",
+    "Malaysia",
+    "Marshall Islands",
+    "Mauritius",
+    "Mexico",
+    "Micronesia",
+    "Moldova",
+    "Montenegro",
+    "New Zealand",
+    "Nicaragua",
+    "North Macedonia",
+    "Palau",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Saint Kitts and Nevis",
+    "Saint Lucia",
+    "Saint Vincent and the Grenadines",
+    "Samoa",
+    "Serbia",
+    "Seychelles",
+    "Singapore",
+    "Solomon Islands",
+    "South Korea",
+    "Taiwan",
+    "The Bahamas",
+    "Timor-Leste",
+    "Tonga",
+    "Trinidad and Tobago",
+    "Tuvalu",
+    "Ukraine",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Uruguay",
+    "Venezuela"
+  ],
+  "visa_exempt_note": "Nationals of the listed visa-exempt countries and territories need an ETIAS travel authorisation for a short-term stay in any of the 30 countries requiring ETIAS. Special travel-document conditions apply to some (e.g. biometric passports for the Western Balkans, Georgia, Moldova and Ukraine; Hong Kong SAR, Macao SAR and Taiwan passports issued with an identity card number).",
+  "update_history": [
+    {
+      "date": "2018-09-19",
+      "change": "ETIAS Regulation (EU) 2018/1240 adopted; fee set at EUR 7.",
+      "sources": [
+        "etias_regulation_2018_1240"
+      ]
+    },
+    {
+      "date": "2025-07-17",
+      "change": "Commission announces the fee will rise from EUR 7 to EUR 20.",
+      "sources": [
+        "etias_ec_news_2025"
+      ]
+    },
+    {
+      "date": "2025-10-29",
+      "change": "Delegated Regulation (EU) 2025/1411 published; fee of EUR 20 written into Article 18(1).",
+      "sources": [
+        "etias_fee_2025_1411"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "change": "COM(2026) 682 final: entry into operations currently planned for the second quarter of 2027.",
+      "sources": [
+        "com_2026_682"
+      ]
+    }
+  ],
+  "sources": [
+    "etias_regulation_2018_1240",
+    "etias_fee_2025_1411",
+    "etias_ec_news_2025",
+    "com_2026_682",
+    "etias_official_what",
+    "etias_official_who",
+    "etias_official_need",
+    "etias_official_faq",
+    "eurocalc_etias"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hmmh180909-netizen/eu-schengen-etias-2027/schema/ees.schema.json",
+  "title": "EES dataset schema (v1.0.0)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dataset",
+    "title",
+    "checked",
+    "license",
+    "status",
+    "operational_since",
+    "progressive_start",
+    "legal_framework",
+    "timeline",
+    "what_it_records",
+    "applies_to",
+    "countries_using_ees",
+    "exemptions",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "dataset": {
+      "type": "string",
+      "const": "ees"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "checked": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "license": {
+      "type": "string",
+      "const": "CC-BY-4.0"
+    },
+    "homepage": {
+      "type": "string"
+    },
+    "repository": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "planned",
+        "progressive",
+        "fully_operational"
+      ]
+    },
+    "operational_since": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "progressive_start": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "legal_framework": {
+      "type": "object",
+      "required": [
+        "regulation",
+        "sources"
+      ],
+      "properties": {
+        "regulation": {
+          "type": "string"
+        },
+        "progressive_start": {
+          "type": "string"
+        },
+        "start_date_decision": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "type",
+          "event",
+          "sources"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "legislation",
+              "decision",
+              "start",
+              "milestone",
+              "operational",
+              "announcement"
+            ]
+          },
+          "event": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "what_it_records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "records_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "applies_to": {
+      "type": "object",
+      "required": [
+        "who",
+        "stay_definition",
+        "sources"
+      ],
+      "properties": {
+        "who": {
+          "type": "string"
+        },
+        "stay_definition": {
+          "type": "string"
+        },
+        "what_is_registered": {
+          "type": "string"
+        },
+        "stamping": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "countries_using_ees_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "countries_using_ees": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "name"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "countries_using_ees_note": {
+      "type": "string"
+    },
+    "exemptions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "rule"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "rule": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "exemptions_legal_base": {
+      "type": "string"
+    },
+    "exemptions_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  }
+}

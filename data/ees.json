@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0.0",
+  "dataset": "ees",
+  "title": "Entry/Exit System (EES) — timeline, scope and exemptions",
+  "description": "The EU Entry/Exit System: progressive start on 12 October 2025, fully operational on 10 April 2026, the biometric data it records, the countries using it and the categories of traveller it does not apply to.",
+  "checked": "2026-12-31",
+  "license": "CC-BY-4.0",
+  "homepage": "https://eurocalc-lab.pages.dev/etias-cost/",
+  "repository": "https://github.com/hmmh180909-netizen/eu-schengen-etias-2027",
+  "status": "fully_operational",
+  "operational_since": "2026-04-10",
+  "progressive_start": "2025-10-12",
+  "legal_framework": {
+    "regulation": "Regulation (EU) 2017/2226 establishing the Entry/Exit System (EES)",
+    "progressive_start": "Regulation (EU) 2025/1534 (adopted 18 July 2025; OJ 23 July 2025; entered into force 26 July 2025)",
+    "start_date_decision": "Commission Implementing Decision (EU) 2025/1544 of 30 July 2025 — EES starts operations on 12 October 2025",
+    "sources": [
+      "ees_regulation_2017_2226",
+      "ees_progressive_2025_1534",
+      "ees_start_decision_2025_1544"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "2025-07-18",
+      "type": "legislation",
+      "event": "Regulation (EU) 2025/1534 adopted — rules for a progressive start of EES operations over 180 days.",
+      "sources": [
+        "ees_progressive_2025_1534",
+        "ees_ec_entry_exit"
+      ]
+    },
+    {
+      "date": "2025-07-26",
+      "type": "legislation",
+      "event": "Regulation (EU) 2025/1534 enters into force.",
+      "sources": [
+        "ees_progressive_2025_1534",
+        "ees_ec_smart_borders"
+      ]
+    },
+    {
+      "date": "2025-07-30",
+      "type": "decision",
+      "event": "Commission Implementing Decision (EU) 2025/1544 sets 12 October 2025 as the date the EES starts operations.",
+      "sources": [
+        "ees_start_decision_2025_1544"
+      ]
+    },
+    {
+      "date": "2025-10-12",
+      "type": "start",
+      "event": "Progressive start of EES operations begins (180-day roll-out: by day 30 at least 10 %, day 90 at least 35 %, day 150 at least 50 %, day 170 all short-stay third-country nationals registered).",
+      "sources": [
+        "ees_start_decision_2025_1544",
+        "ees_progressive_2025_1534",
+        "ees_ec_smart_borders"
+      ]
+    },
+    {
+      "date": "2026-04-09",
+      "type": "milestone",
+      "event": "End of the progressive implementation period.",
+      "sources": [
+        "ees_official_faq"
+      ]
+    },
+    {
+      "date": "2026-04-10",
+      "type": "operational",
+      "event": "EES becomes fully operational at all external border crossing points of the European countries using the system; it replaces the stamping of passports and enables automatic detection of overstayers.",
+      "sources": [
+        "ees_ec_smart_borders",
+        "ees_ec_entry_exit",
+        "ees_official_faq"
+      ]
+    }
+  ],
+  "what_it_records": [
+    "Name and travel document data",
+    "Biometric data: fingerprints and captured facial image",
+    "Date and place of entry and exit",
+    "Refusals of entry"
+  ],
+  "records_sources": [
+    "ees_ec_entry_exit",
+    "ees_official_what"
+  ],
+  "applies_to": {
+    "who": "Non-EU nationals — travellers not holding the nationality of any EU country or of Iceland, Liechtenstein, Norway or Switzerland — who either need a short-stay visa or do not need a visa to travel for a short stay in the European countries using the EES.",
+    "stay_definition": "Short stay means up to 90 days within any 180-day period, calculated as a single period for all the European countries using the EES.",
+    "what_is_registered": "Each entry and exit (and each refusal of entry) is electronically registered in the EES.",
+    "stamping": "Passports are still stamped manually in Cyprus and Ireland, which do not use the EES.",
+    "sources": [
+      "ees_official_what"
+    ]
+  },
+  "countries_using_ees_count": 28,
+  "countries_using_ees": [
+    {
+      "code": "AT",
+      "name": "Austria"
+    },
+    {
+      "code": "BE",
+      "name": "Belgium"
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria"
+    },
+    {
+      "code": "HR",
+      "name": "Croatia"
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia"
+    },
+    {
+      "code": "DK",
+      "name": "Denmark"
+    },
+    {
+      "code": "EE",
+      "name": "Estonia"
+    },
+    {
+      "code": "FI",
+      "name": "Finland"
+    },
+    {
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "code": "DE",
+      "name": "Germany"
+    },
+    {
+      "code": "GR",
+      "name": "Greece"
+    },
+    {
+      "code": "HU",
+      "name": "Hungary"
+    },
+    {
+      "code": "IS",
+      "name": "Iceland"
+    },
+    {
+      "code": "IT",
+      "name": "Italy"
+    },
+    {
+      "code": "LV",
+      "name": "Latvia"
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania"
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg"
+    },
+    {
+      "code": "MT",
+      "name": "Malta"
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands"
+    },
+    {
+      "code": "NO",
+      "name": "Norway"
+    },
+    {
+      "code": "PL",
+      "name": "Poland"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal"
+    },
+    {
+      "code": "RO",
+      "name": "Romania"
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia"
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia"
+    },
+    {
+      "code": "ES",
+      "name": "Spain"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden"
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland"
+    }
+  ],
+  "countries_using_ees_note": "List as published on the official EES website (travel-europe.europa.eu/ees/what-is-the-ees, checked 2026-12-31): 28 European countries. Liechtenstein does not appear in that list even though it is a Schengen country; the page's introductory text refers to 'the 29 European countries using the system'.",
+  "exemptions": [
+    {
+      "id": "eea_nationals",
+      "rule": "Nationals of the European countries using the EES, as well as Cyprus and Ireland."
+    },
+    {
+      "id": "eu_family_residence_card",
+      "rule": "Non-EU nationals who hold a residence card and are immediately related to an EU national."
+    },
+    {
+      "id": "non_eu_family_residence_card",
+      "rule": "Non-EU nationals who hold a residence card or residence permit and are immediately related to a non-EU national who can travel throughout Europe like an EU citizen."
+    },
+    {
+      "id": "intra_corporate_transfer_and_study",
+      "rule": "Non-EU nationals travelling as part of an intra-corporate transfer or for research, studies, training, voluntary service, pupil exchange schemes, educational projects or au-pairing."
+    },
+    {
+      "id": "residence_permits_long_stay_visas",
+      "rule": "Holders of residence permits and long-stay visas."
+    },
+    {
+      "id": "andorra_monaco_san_marino_vatican",
+      "rule": "Nationals of Andorra, Monaco and San Marino and holders of a passport issued by the Vatican City State or the Holy See."
+    },
+    {
+      "id": "border_check_exemptions",
+      "rule": "People exempt from border checks or granted certain privileges with respect to border checks (e.g. heads of state, accredited diplomats, cross-border workers); diplomats on short stay may be exempt under certain conditions."
+    },
+    {
+      "id": "nato_forces",
+      "rule": "Members of the armed forces travelling on NATO or Partnership for Peace business holding the required identification and movement order; may extend to civilian component or dependants under the NATO Status of Forces Agreement."
+    },
+    {
+      "id": "local_border_traffic",
+      "rule": "People not required to cross external borders solely at border crossing points and during fixed opening hours; holders of a valid local border traffic permit."
+    },
+    {
+      "id": "rail_crew_and_transit_documents",
+      "rule": "Crew members of passenger and goods trains on international connecting journeys; holders of a valid Facilitated Rail Transit Document or Facilitated Transit Document travelling by train without disembarking in the EU."
+    }
+  ],
+  "exemptions_legal_base": "Article 2(3) of Regulation (EU) 2017/2226",
+  "exemptions_sources": [
+    "ees_official_exempt"
+  ],
+  "sources": [
+    "ees_regulation_2017_2226",
+    "ees_progressive_2025_1534",
+    "ees_start_decision_2025_1544",
+    "ees_ec_smart_borders",
+    "ees_ec_entry_exit",
+    "ees_official_what",
+    "ees_official_exempt",
+    "ees_official_faq",
+    "eurocalc_etias"
+  ]
+}

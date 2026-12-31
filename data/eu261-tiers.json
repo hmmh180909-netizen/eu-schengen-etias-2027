@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0.0",
+  "dataset": "eu261-tiers",
+  "title": "EU261 / UK261 — flight delay and cancellation compensation tiers",
+  "description": "The EU261 compensation bands (EUR 250 / 400 / 600 by distance), the 50 % reduction and trigger conditions, the UK261 equivalents in pounds sterling, and the changes made by Regulation (EU) 2026/2202 that applies from 23 October 2027.",
+  "checked": "2026-12-31",
+  "license": "CC-BY-4.0",
+  "homepage": "https://eurocalc-lab.pages.dev/eu261/",
+  "repository": "https://github.com/hmmh180909-netizen/eu-schengen-etias-2027",
+  "common_rules": [
+    {
+      "id": "arrival_delay_trigger_hours",
+      "rule": "A flight delayed so that the passenger reaches the final destination more than three hours after the scheduled arrival time triggers the right to compensation (EU: Article 6(4) of Regulation (EU) 2026/2202 from 23 Oct 2027, codifying the CJEU's 'Sturgeon' judgment; UK: CAA guidance).",
+      "sources": [
+        "eu261_2026_2202",
+        "caa_delays"
+      ]
+    },
+    {
+      "id": "extraordinary_circumstances",
+      "rule": "No compensation is due where the cancellation, delay or missed connection was caused by extraordinary circumstances and could not have been avoided even if the carrier had taken all reasonable measures. From 23 Oct 2027 the EU rule lists extraordinary circumstances in a non-exhaustive Annex and puts the burden of proof on the carrier (Article 6c).",
+      "sources": [
+        "eu261_2004",
+        "eu261_2026_2202"
+      ]
+    },
+    {
+      "id": "care_while_waiting",
+      "rule": "Right to assistance (meals, refreshments, two calls/emails, accommodation if an overnight stay becomes necessary) once a delay at departure reaches 2 hours (≤1 500 km), 3 hours (1 500–3 500 km and intra-EU over 1 500 km) or 4 hours (over 3 500 km).",
+      "sources": [
+        "eu261_2004",
+        "caa_delays"
+      ]
+    },
+    {
+      "id": "refund_after_5_hours",
+      "rule": "When the delay at departure reaches five hours the passenger may choose reimbursement of the ticket instead of travelling.",
+      "sources": [
+        "eu261_2004",
+        "eu261_2026_2202",
+        "caa_delays"
+      ]
+    },
+    {
+      "id": "distance_method",
+      "rule": "Distances are measured by the great-circle route method between the initial point of departure and the final destination.",
+      "sources": [
+        "eu261_2004",
+        "eu261_2026_2202"
+      ]
+    }
+  ],
+  "regimes": [
+    {
+      "id": "eu261",
+      "name": "EU261",
+      "full_name": "Regulation (EC) No 261/2004 as amended by Regulation (EU) 2026/2202",
+      "currency": "EUR",
+      "scope": "Flights departing from an airport in an EU Member State (any carrier), and flights departing from a third country to an EU airport where the operating air carrier is a Union air carrier (Regulation (EC) No 261/2004 Article 3(1)). The same rules are applied in Iceland, Liechtenstein and Norway (EEA Agreement) and Switzerland (EU–Switzerland air transport agreement).",
+      "scope_sources": [
+        "eu261_2004",
+        "eu261_2026_2202"
+      ],
+      "current_law": {
+        "instrument": "Regulation (EC) No 261/2004 (OJ L 46, 17.2.2004)",
+        "applies_to_flights": "until 22 October 2027",
+        "sources": [
+          "eu261_2004"
+        ]
+      },
+      "amendment_2026_2202": {
+        "instrument": "Regulation (EU) 2026/2202 of 16 September 2026 (OJ L 2026/2202, 2.10.2026)",
+        "published": "2026-10-02",
+        "entered_into_force": "2026-10-22",
+        "applies_from": "2027-10-23",
+        "compensation_amounts_unchanged": true,
+        "sources": [
+          "eu261_2026_2202"
+        ],
+        "changes": [
+          "Compensation amounts unchanged: EUR 250 / EUR 400 / EUR 600 (Article 7(1)).",
+          "Delay: right to compensation on request when arrival at the final destination is delayed by more than three hours (Article 6(4)) — codifies the CJEU 'Sturgeon' case law.",
+          "Missed connecting flight (single contract): the operating carrier of the disrupted preceding flight must reroute and provide assistance; if it cannot reroute within five hours it must also offer reimbursement; compensation if arrival at the final destination is delayed more than three hours against the original schedule (Article 6b).",
+          "Tarmac delay: after two hours on the tarmac passengers must be allowed to disembark, subject to safety, security, immigration or air traffic control reasons; cabin heating/cooling, toilets and water (Article 6a).",
+          "Cancellation: no compensation where the passenger is informed at least 14 calendar days before departure; if informed later, no compensation only where rerouting departs no more than one hour earlier and arrives less than two hours late (Article 5(5)).",
+          "Extraordinary circumstances: non-exhaustive list in the Annex; the carrier bears the burden of proving the circumstance, the direct causal link and that it took all reasonable measures; it must specify which listed circumstance it invokes (Article 6c and Annex).",
+          "50 % reduction of the EUR 600 band when the arrival delay does not exceed four hours (Article 7(2)); 50 % / 25 % reductions for rerouting that departs earlier than the original flight (Article 7(3)).",
+          "Compensation claims: request within nine months of the actual departure date; the carrier must acknowledge receipt immediately and, within 30 calendar days, pay or give a reasoned justification (Article 7(9)). The carrier must inform passengers of their right to compensation within 96 hours of the end of the journey (Article 7(4)).",
+          "Complaints (Article 15a): a complaint may be submitted to the carrier or intermediary within 12 months of the flight date or three months after the compensation request, whichever is later; receipt confirmed within 7 working days; reasoned reply within one month (final reply within less than two months).",
+          "Reimbursement: automatic reimbursement within seven calendar days by electronic bank transfer (Article 8(1)(a)). Compensation is paid by electronic bank transfer unless the passenger explicitly agrees otherwise on a durable medium (Article 7(7)). Vouchers are optional and require explicit consent (Article 8a).",
+          "Self-rerouting: if the carrier does not offer rerouting within three hours, the passenger may arrange rerouting with another carrier or mode of transport and be reimbursed (Article 8).",
+          "Review of the Regulation by 23 October 2031 and every five years thereafter (Article 17)."
+        ]
+      },
+      "tiers": [
+        {
+          "band": "1",
+          "label": "Short flights",
+          "distance_km_min": 0,
+          "distance_km_max": 1500,
+          "intra_eu_only": false,
+          "amount": 250,
+          "currency": "EUR",
+          "arrival_delay_trigger_hours": 3,
+          "reduction_50pct_if_arrival_within_hours": 2,
+          "assistance_at_departure_delay_hours": 2,
+          "rule": "All flights of 1 500 km or less (Article 7(1)(a)); under the 2026 revision 'journeys of 1 500 kilometres or less' (Article 7(1)(a)).",
+          "effective_from": "2004-02-17",
+          "applies_after_2027": true,
+          "sources": [
+            "eu261_2004",
+            "eu261_2026_2202"
+          ]
+        },
+        {
+          "band": "2",
+          "label": "Medium flights",
+          "distance_km_min": 1500,
+          "distance_km_max": 3500,
+          "intra_eu_only": false,
+          "amount": 400,
+          "currency": "EUR",
+          "arrival_delay_trigger_hours": 3,
+          "reduction_50pct_if_arrival_within_hours": 3,
+          "assistance_at_departure_delay_hours": 3,
+          "rule": "All intra-EU journeys of more than 1 500 km, and all other journeys between 1 500 km and 3 500 km (Article 7(1)(b)); intra-EU journeys over 1 500 km stay in the band after 2027 (Article 7(1)(b) of the 2026 text).",
+          "effective_from": "2004-02-17",
+          "applies_after_2027": true,
+          "sources": [
+            "eu261_2004",
+            "eu261_2026_2202"
+          ]
+        },
+        {
+          "band": "3",
+          "label": "Long flights",
+          "distance_km_min": 3500,
+          "distance_km_max": null,
+          "intra_eu_only": false,
+          "amount": 600,
+          "currency": "EUR",
+          "arrival_delay_trigger_hours": 3,
+          "reduction_50pct_if_arrival_within_hours": 4,
+          "assistance_at_departure_delay_hours": 4,
+          "rule": "All journeys not falling under band 1 or 2 (Article 7(1)(c)). From 23 Oct 2027 the compensation may be reduced by 50 % (to EUR 300) if the arrival delay does not exceed four hours (Article 7(2)).",
+          "effective_from": "2004-02-17",
+          "applies_after_2027": true,
+          "sources": [
+            "eu261_2004",
+            "eu261_2026_2202"
+          ]
+        }
+      ],
+      "sources": [
+        "eu261_2004",
+        "eu261_2026_2202",
+        "eurocalc_eu261"
+      ]
+    },
+    {
+      "id": "uk261",
+      "name": "UK261",
+      "full_name": "Regulation (EC) No 261/2004 as retained in UK law (UK261)",
+      "currency": "GBP",
+      "scope": "Flights departing from an airport in the United Kingdom, and flights arriving at a UK airport operated by a UK air carrier (retained Regulation (EC) No 261/2004, Article 3).",
+      "scope_sources": [
+        "uk261_legislation",
+        "caa_delays"
+      ],
+      "current_law": {
+        "instrument": "Retained Regulation (EC) No 261/2004 (UK261) — amounts converted to pounds sterling (£220 / £350 / £520) by the Air Passenger Rights and Air Travel Organisers' Licensing (Amendment) (EU Exit) Regulations 2019",
+        "applies_to_flights": "in force",
+        "sources": [
+          "uk261_legislation",
+          "caa_delays"
+        ]
+      },
+      "amendment_2026_2202": null,
+      "tiers": [
+        {
+          "band": "1",
+          "label": "Short flights",
+          "distance_km_min": 0,
+          "distance_km_max": 1500,
+          "intra_eu_only": false,
+          "amount": 220,
+          "currency": "GBP",
+          "arrival_delay_trigger_hours": 3,
+          "reduction_50pct_if_arrival_within_hours": 2,
+          "assistance_at_departure_delay_hours": 2,
+          "rule": "Flights under 1 500 km: £220 per passenger (arrival more than three hours late).",
+          "effective_from": "2020-12-31",
+          "applies_after_2027": true,
+          "sources": [
+            "caa_delays",
+            "uk261_legislation"
+          ]
+        },
+        {
+          "band": "2",
+          "label": "Medium flights",
+          "distance_km_min": 1500,
+          "distance_km_max": 3500,
+          "intra_eu_only": false,
+          "amount": 350,
+          "currency": "GBP",
+          "arrival_delay_trigger_hours": 3,
+          "reduction_50pct_if_arrival_within_hours": 3,
+          "assistance_at_departure_delay_hours": 3,
+          "rule": "Flights between 1 500 km and 3 500 km: £350 per passenger (arrival more than three hours late).",
+          "effective_from": "2020-12-31",
+          "applies_after_2027": true,
+          "sources": [
+            "caa_delays",
+            "uk261_legislation"
+          ]
+        },
+        {
+          "band": "3",
+          "label": "Long flights",
+          "distance_km_min": 3500,
+          "distance_km_max": null,
+          "intra_eu_only": false,
+          "amount": 520,
+          "currency": "GBP",
+          "arrival_delay_trigger_hours": 3,
+          "reduction_50pct_if_arrival_within_hours": 4,
+          "assistance_at_departure_delay_hours": 4,
+          "rule": "Flights over 3 500 km: £260 per passenger if arrival is between three and four hours late; £520 per passenger if arrival is more than four hours late (CAA).",
+          "amount_if_arrival_3_to_4_hours_late": 260,
+          "effective_from": "2020-12-31",
+          "applies_after_2027": true,
+          "sources": [
+            "caa_delays",
+            "uk261_legislation"
+          ]
+        }
+      ],
+      "sources": [
+        "caa_delays",
+        "uk261_legislation",
+        "eurocalc_eu261"
+      ]
+    }
+  ],
+  "sources": [
+    "eu261_2004",
+    "eu261_2026_2202",
+    "caa_delays",
+    "uk261_legislation",
+    "eurocalc_eu261"
+  ]
+}

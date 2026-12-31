@@ -1,0 +1,7 @@
+regime,band,label,distance_km_min,distance_km_max,amount,currency,arrival_delay_trigger_hours,reduction_50pct_if_arrival_within_hours,assistance_at_departure_delay_hours,effective_from,rule,sources
+eu261,1,Short flights,0,1500,250,EUR,3,2,2,2004-02-17,All flights of 1 500 km or less (Article 7(1)(a)); under the 2026 revision 'journeys of 1 500 kilometres or less' (Article 7(1)(a)).,eu261_2004;eu261_2026_2202
+eu261,2,Medium flights,1500,3500,400,EUR,3,3,3,2004-02-17,"All intra-EU journeys of more than 1 500 km, and all other journeys between 1 500 km and 3 500 km (Article 7(1)(b)); intra-EU journeys over 1 500 km stay in the band after 2027 (Article 7(1)(b) of the 2026 text).",eu261_2004;eu261_2026_2202
+eu261,3,Long flights,3500,,600,EUR,3,4,4,2004-02-17,All journeys not falling under band 1 or 2 (Article 7(1)(c)). From 23 Oct 2027 the compensation may be reduced by 50 % (to EUR 300) if the arrival delay does not exceed four hours (Article 7(2)).,eu261_2004;eu261_2026_2202
+uk261,1,Short flights,0,1500,220,GBP,3,2,2,2020-12-31,Flights under 1 500 km: £220 per passenger (arrival more than three hours late).,caa_delays;uk261_legislation
+uk261,2,Medium flights,1500,3500,350,GBP,3,3,3,2020-12-31,Flights between 1 500 km and 3 500 km: £350 per passenger (arrival more than three hours late).,caa_delays;uk261_legislation
+uk261,3,Long flights,3500,,520,GBP,3,4,4,2020-12-31,Flights over 3 500 km: £260 per passenger if arrival is between three and four hours late; £520 per passenger if arrival is more than four hours late (CAA).,caa_delays;uk261_legislation

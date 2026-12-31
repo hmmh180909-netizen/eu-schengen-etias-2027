@@ -1,0 +1,193 @@
+{
+  "name": "eu-schengen-etias-2027",
+  "title": "EU Schengen · ETIAS · EES · EU261 Open Data (2026–2027 rule set)",
+  "description": "ETIAS fee and planned 2027 start, EES timeline, Schengen 90/180 rule and 29 members, EU261/UK261 compensation tiers with Regulation (EU) 2026/2202 changes.",
+  "version": "1.0.0",
+  "created": "2026-12-31",
+  "homepage": "https://eurocalc-lab.pages.dev/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "resources": [
+    {
+      "name": "etias",
+      "path": "data/etias.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schema/etias.schema.json",
+      "title": "ETIAS — European Travel Information and Authorisation System (2027 rule set)"
+    },
+    {
+      "name": "ees",
+      "path": "data/ees.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schema/ees.schema.json",
+      "title": "Entry/Exit System (EES) — timeline, scope and exemptions"
+    },
+    {
+      "name": "schengen-90-180",
+      "path": "data/schengen-90-180.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schema/schengen-90-180.schema.json",
+      "title": "Schengen 90/180-day short-stay rule"
+    },
+    {
+      "name": "eu261-tiers",
+      "path": "data/eu261-tiers.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schema/eu261-tiers.schema.json",
+      "title": "EU261 / UK261 — flight delay and cancellation compensation tiers"
+    },
+    {
+      "name": "sources",
+      "path": "data/sources.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "schema": "schema/sources.schema.json",
+      "title": "Sources — EU Schengen · ETIAS · EES · EU261 open data"
+    },
+    {
+      "name": "etias-csv",
+      "path": "data/etias.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "ees-timeline-csv",
+      "path": "data/ees-timeline.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "schengen-members-csv",
+      "path": "data/schengen-members.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "eu261-tiers-csv",
+      "path": "data/eu261-tiers.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "sources-csv",
+      "path": "data/sources.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schengen Borders Code — Regulation (EU) 2016/399, Article 6",
+      "path": "https://eur-lex.europa.eu/eli/reg/2016/399/oj"
+    },
+    {
+      "title": "The Schengen area",
+      "path": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en"
+    },
+    {
+      "title": "History of Schengen",
+      "path": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/history-schengen_en"
+    },
+    {
+      "title": "Bulgaria and Romania join the Schengen Area",
+      "path": "https://home-affairs.ec.europa.eu/news/bulgaria-and-romania-join-schengen-area-2025-01-03_en"
+    },
+    {
+      "title": "The Schengen area explained",
+      "path": "https://www.consilium.europa.eu/en/policies/schengen-area/"
+    },
+    {
+      "title": "Schengen short-stay calculator (short-stay visa page)",
+      "path": "https://home-affairs.ec.europa.eu/policies/schengen/short-stay-visa_en"
+    },
+    {
+      "title": "Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS)",
+      "path": "https://eur-lex.europa.eu/eli/reg/2018/1240/oj"
+    },
+    {
+      "title": "Commission Delegated Regulation (EU) 2025/1411 amending Regulation (EU) 2018/1240 as regards the ETIAS travel authorisation fee",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1411"
+    },
+    {
+      "title": "The European travel authorisation ETIAS will cost EUR 20",
+      "path": "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en"
+    },
+    {
+      "title": "COM(2026) 682 final — Communication on the verification of the full application of the Schengen acquis by Cyprus",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=COM%3A2026%3A682%3AFIN"
+    },
+    {
+      "title": "What is ETIAS",
+      "path": "https://travel-europe.europa.eu/etias/about-etias/what-is-etias"
+    },
+    {
+      "title": "Who should apply",
+      "path": "https://travel-europe.europa.eu/etias/about-etias/who-should-apply"
+    },
+    {
+      "title": "What you need to apply",
+      "path": "https://travel-europe.europa.eu/etias/how-to-apply/what-you-need-to-apply"
+    },
+    {
+      "title": "Frequently asked questions — ETIAS",
+      "path": "https://travel-europe.europa.eu/etias/faq"
+    },
+    {
+      "title": "Regulation (EU) 2017/2226 establishing the Entry/Exit System (EES)",
+      "path": "https://eur-lex.europa.eu/eli/reg/2017/2226/oj"
+    },
+    {
+      "title": "Regulation (EU) 2025/1534 on temporary derogations as regards the progressive start of operations of the Entry/Exit System",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1534"
+    },
+    {
+      "title": "Commission Implementing Decision (EU) 2025/1544 determining the date from which the Entry/Exit System is to start operations",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025D1544"
+    },
+    {
+      "title": "Smart Borders",
+      "path": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders_en"
+    },
+    {
+      "title": "Entry-Exit System (EES)",
+      "path": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en"
+    },
+    {
+      "title": "What is the EES?",
+      "path": "https://travel-europe.europa.eu/ees/what-is-the-ees"
+    },
+    {
+      "title": "To whom does the EES not apply?",
+      "path": "https://travel-europe.europa.eu/ees/to-whom-does-ees-not-apply"
+    },
+    {
+      "title": "FAQs about EES",
+      "path": "https://travel-europe.europa.eu/ees/faq"
+    },
+    {
+      "title": "Regulation (EC) No 261/2004 (Article 6 delay, Article 7 compensation)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261"
+    },
+    {
+      "title": "Regulation (EU) 2026/2202 amending Regulation (EC) No 261/2004 and Council Regulation (EC) No 2027/97",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2202"
+    },
+    {
+      "title": "Delays — your rights when a flight is delayed or diverted (UK261)",
+      "path": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays"
+    },
+    {
+      "title": "Regulation (EC) No 261/2004 as retained in UK law (UK261)",
+      "path": "https://www.legislation.gov.uk/eur/2004/261/body"
+    }
+  ]
+}

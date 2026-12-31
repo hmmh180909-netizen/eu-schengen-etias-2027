@@ -1,0 +1,7 @@
+date,type,event,sources
+2025-07-18,legislation,Regulation (EU) 2025/1534 adopted — rules for a progressive start of EES operations over 180 days.,ees_progressive_2025_1534;ees_ec_entry_exit
+2025-07-26,legislation,Regulation (EU) 2025/1534 enters into force.,ees_progressive_2025_1534;ees_ec_smart_borders
+2025-07-30,decision,Commission Implementing Decision (EU) 2025/1544 sets 12 October 2025 as the date the EES starts operations.,ees_start_decision_2025_1544
+2025-10-12,start,"Progressive start of EES operations begins (180-day roll-out: by day 30 at least 10 %, day 90 at least 35 %, day 150 at least 50 %, day 170 all short-stay third-country nationals registered).",ees_start_decision_2025_1544;ees_progressive_2025_1534;ees_ec_smart_borders
+2026-04-09,milestone,End of the progressive implementation period.,ees_official_faq
+2026-04-10,operational,EES becomes fully operational at all external border crossing points of the European countries using the system; it replaces the stamping of passports and enables automatic detection of overstayers.,ees_ec_smart_borders;ees_ec_entry_exit;ees_official_faq
